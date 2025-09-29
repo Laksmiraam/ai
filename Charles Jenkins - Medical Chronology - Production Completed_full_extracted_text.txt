@@ -1,0 +1,380 @@
+Accident Report
+EMS Report Abstract
+Injury Report
+Brief Summary / Flow of Events: Not applicable
+Missing Records
+Patient History
+Drug Allergy: Amlodipine, Baclofen – Blood in stool, Flexeril – Tingling feeling (MR - Sumner Medical Group & Express Care Gallatin - Jenkins Charles - 6
+Other Allergy: Not available
+Family History: Bother: Gout, arthritis, hypertension; Sister: Rheumatoid arthritis; Father: Deceased, rheumatoid arthritis, kidney disease; Mother: Alive, spinal stenosis. (MR - Sumner Medical Group & Express Care Gallatin - Jenkins Charles – 6)
+Social History: Current every day smoker (MR Tristar Skyline Medical Center – 12)
+Past medical history: Asthma, hypertension, Gastroesophageal reflux disease, headache, renal failure, congestive heart failure, rheumatoid arthritis. (MR Tristar Skyline Medical Center – 11, MR - Sumner Medical Group & Express Care Gallatin - Jenkins Charles – 6)
+Past surgical history: Spine surgery – Back surgery. Left leg/ankle surgery, left hand surgery, spinal cord stimulator. (MR Tristar Skyline Medical Center – 12)
+Prior occupational history: Not available
+Current occupational status: Not available
+MEDICAL CHRONOLOGY - INSTRUCTIONS TO FOLLOW
+
+General Instructions:
+Accident report: The police report is an investigation summary table which comprises details of facts and liability related to the motor vehicle collision, statements of the investigating officer and witness. – This table will be filled only if the traffic collision report is available
+EMS/Fire Rescue report:This is prehospital care report table which includes level of medical care, chief complaints, objective examinations, assessments, treatment rendered, and transportation details within EMS service. – This table will be filled only if the report is available
+Injury report: This comprises of an abstract of the patient's related damages, surgical details, disability, ADLs details, etc  – This table will be filled only if there is one date of loss available.
+Brief Summary/Flow of Events: This will include only the related prior conditions, injuries due to the subject incident, significant surgical procedures, therapy outcome, any complication due to hospitalization and status as per the last available record. Events will be presented date wise with provider details  – This will be filled only if there are more than one date of loss or if requested as a standing order.
+Missing medical record: – This table comprises of all the missing records, inclusive of interim, probable and confirmatory missing records.
+Patient History:Details related to the patient's past history (medical, surgical, social, occupational, family history and allergy details.) present in the medical records
+Verbatim Detailed Medical Chronology: Information captured "as it is" in the medical records without alteration of the meaning. - Type of information capture (all details/zoom-out model and relevant details/zoom-in model) is as per the demands of the case which will be elaborated under the 'Specific Instructions'
+Reviewer's Comments:Comments on contradictory information and misinterpretations in the medical records, illegible handwritten notes, missing records, clarifications needed etc. are given in italics and red font color and will appear as  – * Reviewer's Comment
+Illegible Dates: Illegible and missing dates are presented as "00/00/0000" (mm/dd/yyyy format)
+Illegible Notes: Illegible handwritten notes are left as a blank space "_____" with a note as "Illegible Notes" in the heading of the particular consultation/report.
+Specific Instructions
+Medical chronology focuses on the Motor Vehicle Collision on 04/26/2024 and the resulting injuries to (his neck and low back pain) and their treatment
+Multiple follow-up visits related to case focus have been captured in detail
+Repeated information have not been captured in the chronology
+PARAMETER | DETAILS | DETAILS | PDF REF
+Date and Time of Accident | 04/26/2024 20:30 | 04/26/2024 20:30 | Police Report (Jenkins) - 1
+Location | City | Nashville | Police Report (Jenkins) - 1, 8
+Location | State | - | Police Report (Jenkins) - 1, 8
+Location | County | Davidson | Police Report (Jenkins) - 1, 8
+Location | Highway | 165 n near mm 88.8 i | Police Report (Jenkins) - 1, 8
+Direction of Travel | North | North | Police Report (Jenkins) - 9
+Speed | Not available | Not available
+Scene of Accident | Weather conditions: Clear
+Roadway condition: Dry
+Light condition: Dark-Lighted | Weather conditions: Clear
+Roadway condition: Dry
+Light condition: Dark-Lighted | Police Report (Jenkins) - 1
+No of Vehicles Involved | 3 | 3 | Police Report (Jenkins) - 1
+Party Details | Vehicle#1: Charles Jenkins
+Vehicle#2: Brent Webb | Vehicle#1: Charles Jenkins
+Vehicle#2: Brent Webb | Police Report (Jenkins) - 2-4
+Vehicle 1 Details | Year | 1988 | Police Report (Jenkins) - 2-4
+Vehicle 1 Details | Color | Blue | Police Report (Jenkins) - 2-4
+Vehicle 1 Details | Model | FLM | Police Report (Jenkins) - 2-4
+Vehicle 1 Details | VIN Number | 2GCDC14H1J11109952 | Police Report (Jenkins) - 2-4
+Vehicle 1 Details | Policy Number | 968743060 | Police Report (Jenkins) - 2-4
+Vehicle 2 Details | Year | 2020 | Police Report (Jenkins) - 2-4
+Vehicle 2 Details | Color | White | Police Report (Jenkins) - 2-4
+Vehicle 2 Details | Model | TR | Police Report (Jenkins) - 2-4
+Vehicle 2 Details | VIN Number | 5FNYF8H57NB000361 | Police Report (Jenkins) - 2-4
+Vehicle 2 Details | Policy Number | 6094713911 | Police Report (Jenkins) - 2-4
+Description of Accident | On 04/26/2024 officers responded to a vehicle crash on 165 n near mm 88.8 involving 3 vehicles. Upon police arrival officers spoke to all parties involved. The driver in vehicle 1 advised he was in the number one lane on 165 when a vehicle hit him from the back, forcing him to spin out. The driver of vehicle 2 advised vehicle 1 was stopped in a median on 165 N. He then advised he began to slow down to avoid vehicle 1 and when he did, vehicle 3 smashed into the back of him forcing him to then hit vehicle 1. The driver of vehicle 3 advised he observed vehicle 2 slowing down in traffic but was unable to stop in enough time. The driver of vehicle 1 was transported to the hospital due to having neck and back pain. The drivers of vehicle 2 and 3 were not injured. Vehicle 2 and 3 were towed due to damage, vehicle 1 was towed due to the driver being transported to the hospital. Officers complete a report and there was no further incident. | On 04/26/2024 officers responded to a vehicle crash on 165 n near mm 88.8 involving 3 vehicles. Upon police arrival officers spoke to all parties involved. The driver in vehicle 1 advised he was in the number one lane on 165 when a vehicle hit him from the back, forcing him to spin out. The driver of vehicle 2 advised vehicle 1 was stopped in a median on 165 N. He then advised he began to slow down to avoid vehicle 1 and when he did, vehicle 3 smashed into the back of him forcing him to then hit vehicle 1. The driver of vehicle 3 advised he observed vehicle 2 slowing down in traffic but was unable to stop in enough time. The driver of vehicle 1 was transported to the hospital due to having neck and back pain. The drivers of vehicle 2 and 3 were not injured. Vehicle 2 and 3 were towed due to damage, vehicle 1 was towed due to the driver being transported to the hospital. Officers complete a report and there was no further incident. | Police Report (Jenkins) - 8
+Did Airbag Deploy? | N/A | N/A | Police Report (Jenkins) - 2
+Seat Belt Applied? | Yes | Yes | Police Report (Jenkins) - 2
+Seating Position | Front seat-left side | Front seat-left side | Police Report (Jenkins) - 2
+Vehicle Damages/Vehicle Towed | Vehicle 1 was towed due to the driver being transported to the hospital. Towed by: Bailey | Vehicle 1 was towed due to the driver being transported to the hospital. Towed by: Bailey | Police Report (Jenkins) - 8
+Property loss | Not available | Not available
+Violation Code/Reason for Accident/Sobriety and Distraction Factors | Vehicle 3 rear-ended Vehicle 2, causing a chain reaction resulting in Vehicle 2 hitting Vehicle 1.  Vehicle 1 was reportedly stopped in a median | Vehicle 3 rear-ended Vehicle 2, causing a chain reaction resulting in Vehicle 2 hitting Vehicle 1.  Vehicle 1 was reportedly stopped in a median | Police Report (Jenkins) - 8
+Parties Cited/At Fault Party | Vehicle 3 | Vehicle 3 | Police Report (Jenkins) - 8
+Was 911 Called? | Yes | Yes | Police Report (Jenkins) - 1
+Who Arrived at the Scene First? | Police | Police | Police Report (Jenkins) - 1
+Other Details (Witness statements, etc.) | - | -
+PARAMETER | DETAILS | DETAILS | PDF REF
+Date
+EMS Name
+Time Details | Time Called
+Time Details | Time Arrived
+Time Details | Time Departed
+Time Details | Time Arrived at Hospital
+Response Code/Level of Medical Care
+Status of Patient on Arrival
+Chief Complaints
+Narrative
+Vitals/ Pain Level
+Loss of Consciousness
+Impression | Primary
+No details provided
+Secondary
+No details provided | Primary
+No details provided
+Secondary
+No details provided
+Treatment
+Neck Collar Applied?
+Backboard Support?
+Destination
+Other Details
+PARAMETER | DETAILS | PDF REF
+Date of injury | 04/26/2024 | Police Report (Jenkins) - 1
+Related Injuries and Medical Condition Before incident | Past surgical history: Spine surgery – Back surgery. Left leg/ankle surgery, left hand surgery, spinal cord stimulator.
+
+Past medical history: Not available | MR Tristar Skyline Medical Center – 11, MR - Sumner Medical Group & Express Care Gallatin - Jenkins Charles – 6
+Damages Developed/Sustained as a result of incident (diagnoses alone) | Muscle strain 
+Lumbar radiculopathy
+Cervical radiculopathy
+Other spondylosis, cervical region
+Right shoulder pain, unspecified chronicity
+Cervical radiculopathy
+Right carpal tunnel syndrome
+Ulnar neuropathy at elbow of left upper extremity
+Acute radial nerve palsy of right upper extremity
+Lumbar stenosis with neurogenic claudication
+Spondylolisthesis, lumbar region
+Radiculopathy, lumbar region
+Other spondylosis, lumbosacral region
+Other spondylosis, cervicothoracic region
+Cervical pain | Muscle strain (MR Tristar Skyline Medical Center – 17, MR - Nashville Neurosurgery Associates - Jenkins Charles – 19-20, MR - Sumner Medical Group & Express Care Gallatin - Jenkins Charles – 3, MR - Nashville Neurosurgery Associates - Jenkins Charles – 14-15
+Surgeries or procedures underwent as a result of incident | Procedures: Not available
+
+Surgeries: 09/23/2024 : Operative Report for L2-L3 posterior lateral fusion. L2-L3 transforaminal interbody fusion. L2-L3 laminectomy with fascitectomy and foraminotomy. Use of intraoperative neuromonitoring. Use of allograft and autograft for fusion purposes. Removal of spinal cord stimulator | MR - Nashville Neurosurgery Associates 09-16-24 - 12-02-24 – 23-25
+Post surgical complications (infection, DVT, etc) | Not available
+Aggravation of pre-existing conditions (Physician or therapist's statement alone) | Physician or therapist's statement regarding aggravation of pre-existing conditions is unavailable for review
+Did patient return to work (Date and work status as per the last few visits/therapies) | Not available
+Disability (Physician or therapist's statement alone) | Physician or therapist's statement regarding disability is unavailable for review
+Causation (Physician or therapist's statement alone) | Physician or therapist's statement regarding causation is unavailable for review
+Loss of Consortium | Not available
+Non-Compliance | Not available
+What Records are Needed | Hospital/Medical Provider | Date/Time Period | Is Record Missing Confirmatory or Probable? | Hint/Clue that records are missing | Reference
+EMS | Unknown | Confirmatory | Mentioned in ER report dated 04/26/2024 | MR Tristar Skyline Medical Center - 10-19
+DATE | PROVIDER | OCCURRENCE/TREATMENT | FILE NAME | PDF REF
+04/26/2024 | Tristar Skyline Medical Center
+
+Ronald Waters, M.D. | X-ray of chest
+Reason for Exam: MVC with neck and back pain.
+
+Comparison studies: Prior chest X-ray 04/02/2017.
+
+Findings: Exam quality is satisfactory. The cardiac
+silhouette is moderately enlarged. The lungs are clear, with no visible consolidation or mass. No significant pleural effusion or pneumothorax identified. Spine and ribs appear normal. The visualized abdomen is unremarkable.
+
+Impression: Cardiomegaly, no definite acute chest process. | MR Radiology Alliance.pdf | 1
+04/26/2024 | Tristar Skyline Medical Center
+
+Ronald Waters, M.D. | CT of head without IV contrast:
+
+Reason for exam: MVC with neck and back pain
+Comparison studies: None available
+Findings: There is no evidence of intracranial hemorrhage. There are no mass lesions, and no midline shift. There is mild cerebral cortical volume loss. There is minimal subcortical/periventricular white matter change present. Ventricular size appears normal for age. There is no clinically significant sinus disease present. Globes and orbits are unremarkable. The skull, visualized upper spine, and remaining extracranial structures are unremarkable.
+Impression: No definite acute or traumatic intracranial injury is evident. Chronic findings as above. Be aware that some processes, including early infarct, may not be visualized on CT. If clinical concern persists, a follow up MRI might offer increased sensitivity for an occult abnormality. | MR Radiology Alliance.pdf | 2-3
+04/26/2024 | Tristar Skyline Medical Center
+
+Ronald Waters, M.D. | CT of cervical spine without IV contrast
+Reason for exam: Tenderness over C7; MVC with neck and back pain.
+Comparison: No relevant priors.
+Findings: The visualized brain, skull base, and craniovertebral junction are unremarkable for age. There is moderate straightening of the normal cervical lordosis. Cervical vertebral body alignment is within normal limits. No vertebral body compression or displaced fracture demonstrated on this exam. There is mild to moderate degenerative change seen throughout the cervical spine. The thyroid gland and other soft tissue structures are unremarkable. The visualized portion of the upper chest appears to be normal.
+Impression: Cervical degenerative changes, no definite acute injury is readily evident. | MR Radiology Alliance.pdf | 4
+04/26/2024 | Tristar Skyline Medical Center
+
+Ronald Waters, M.D. | CT of lumbar spine without IV contrast
+Reason for exam: Trauma; MVC with neck and back pain
+Comparison: Previous CT lumbar spine study from 02/11/2013.
+Findings: There is moderate straightening of the normal lumbar lordosis. Lumbar vertebral body height and alignment appear normal. There is no displaced fracture evident. Discectomy changes are again seen at L3/4 and L4/5. There is significantly increased degenerative change now present at L2/L3, and also, neurostimulator leads now into the posterior lumbar canal at L1/L2. Screws are again noted in the bilateral facets at L3/4 and L4/5. The visualized soft tissue structures outside the spine show no significant abnormalities.
+Impression: No definite acute or traumatic injury is identified in the lumbar spine. 2. Progression of degenerative changes since prior, also with placement of neurostimulator leads posterior to L1/L2. 3. Other discectomy and postoperative changes appear to be generally stable from prior. | MR Radiology Alliance.pdf | 5
+04/26/2024 | Skyline Medical Center
+
+Rodolfo Acosta, M.D. | Emergency provider note status post motor vehicle collision
+History of present illness: Patient with a reported history of a lumbar fusion at L2-L3 and L4, transported by EMS after being involved in a multi-vehicle MVC. Patient reports that he was entering onto the interstate when all of a sudden he was rear-ended by a tractor-trailer. Patient reports that “I was jolted and cold”.  He reports being restrained with negative airbag deployment. The patient is complaining of lumbar pain and cervical spine pain. Patient reports that the pain was worse when he was being removed from his vehicle.  He is awake, alert and oriented x4. Secondary survey head is atraumatic. There is a cervical collar in place by EMS. The cervical collar was unstrapped temporarily for palpation of cervical spine. There is tenderness over C7 without evidence of step-off or crepitus. C-collar was restrapped. Palpation over the anterior chest wall, abdomen, pelvis review no acute fractures or abnormalities. Patient is moving all 4 extremities appropriately. Inspection of the back there is mild tenderness on palpation over the L-spine area. Negative for step-offs or crepitus.
+Home Medications
+Aspirin EC (Ecotrin) 81 mg, Metoprolol Tartrate (Lopressor) 25mg, Tizanidine (Zanaflex) 4mg, Citalopram (Celexa) 10mg, Gabapentin (Neurontin) 300mg, Albuterol Sulfate (Proventil HFA) 1 PUFF
+Clinical Impression
+Primary Impression: Motor Vehicle Collision (MVC)
+Secondary Impressions: Muscle strain
+Disposition decision: Discharged to Home
+Discharge/care plan: Counseled Regarding Diagnosis, Lab results, Imaging studies, Medication changes, Prescriptions, Need for follow-up, When to return to ED.
+Current visit: Methocarbamol (Robaxin) 750mg, Acetaminophen ER (Tylenol Arthritis Pain) 650mg, Lidocaine (Lidocaine Pain Relief) 1 patch.
+Patient Instructions: ED muscle spasm, ED MVA, general precautions, ED Rest, Ice, Compression, Elevation (RICE)
+Additional instructions: As discussed during your visit to the emergency room this evening, the trauma scans of her were performed on her head, neck, back showed no acute fractures dislocations at this time or evidence of intracranial hemorrhage. The surgical hardware appears to be intact along with your neurostimulator leads as well. Three prescriptions have been sent to your pharmacy that is on file please feel soon as possible and take as directed and as needed. Please continue with all other any prescriptions as prescribed. Continue to follow-up with her primary care physician and other Specialists as needed. Please do not consume alcohol while taking the muscle relaxer as this may increase drowsiness or operate motor vehicles while medication. Return to the emergency room if you experience sudden onset of neck pain that was found in medication or weakness or numbness in your arms or legs.
+Discharge note: I have spoken with the patient and/or caregivers. I have explained the patient's condition, diagnoses and treatment plan based on the information available to me at this time. I have answered the patient's and/or caregiver's questions and addressed any concerns. The patient and/or caregivers have as good an understanding of the patient's diagnosis, condition and treatment plan as can be expected at this point. The vital signs have been stable. The patient's condition is stable and appropriate for discharge from the emergency department. The patient will pursue further outpatient evaluation with the primary care physician or other designated or consulting physician as outlined in the discharge instructions. The patient and/or caregivers are agreeable to this plan of care and follow-up instructions have been explained in detail. The patient and/or caregivers have received these instructions in written format and have expressed an understanding of the discharge instructions. The patient and/or caregivers are aware that any significant change in condition or worsening of symptoms should prompt an immediate return to this or the closest emergency department or a call to 911. | MR Tristar Skyline Medical Center.pdf | 10-19
+06/03/2024 | Nashville Neurosurgery Associates, Gallatin
+
+James Barry III, M.D., Erica Pennington, NP | Follow-up viist for neck and low back pain
+Chief complaint: Neck and back pain.
+History of present illness: Back pain: Mr. Jenkins presents for evaluation of cervical radiculopathy as referred by his PCP Kathryn Helson, FNP. He has a previous history of lumbar fusion at L3-5, as well as, placement of a Medtronic SCS on 10/20/16, both by Dr. Schooley. He was transported by EMS to the Skyline ER on 4/26/24 after being involved in a multi-vehicle MVC. He reported that he was entering onto the interstate when all the sudden he was rear-ended by a tractor trailer. He stated that he was restrained with a negative airbag deployment and a positive LOC. On exam, he had tenderness over C7 and his lumbar area without any focal neurological deficits. CT scans of the cervical and lumbar spine were negative for acute fractures or dislocation. Lumbar hardware and neurostimulator leads appeared intact. The lumbar CT scan also showed significantly increased degenerative changes at L2-3. The patient was discharged on 04/26/2024 with prescriptions for Robaxin 750 mg and Lidocaine patches and advised to follow up with his PCP for further evaluation of his symptoms. Today, the patient reports neck pain that radiates into his bilateral arms to his hands (right>left) and lower back pain that radiates into his bilateral hips and groin. He states that he has numbness and tingling in his BL upper extremities and a burning sensation in his left leg. He reports decreased fine motor coordination, but denies any numbness or weakness in his legs. He denies any bowel/bladder dysfunction. The patient tells me that his back pain is worse with bending and prolonged sitting, standing and walking; his neck pain is worse with moving his neck and raising his arm. His PCP has referred him to pain management, who he is scheduled to see later this week. The patient is now here for further evaluation and management.
+Interval history/subjective/subjective complaints: The patient reports neck pain that radiates into his bilateral arms to his hands (right>left) and lower back pain that radiates into his bilateral hips and groin. He states that he has numbness and tingling in his bilateral upper extremities and a burning sensation in his left leg. He reports decreased fine motor coordination. His back pain is worse with bending and prolonged sitting, standing and walking; his neck pain is worse with moving his neck and raising his arm.
+Review of system:
+General/constitutional: Unable to sleep admits.
+Genitourinary: Frequent urination admits.
+Musculoskeletal: Low back pain admits. Neck pain admits. Trouble walking admits. Joint swelling admits. Numbness admits. Joint pain admits.
+Neurologic: Headache admits.
+Examination/objective findings/objective/physical exam/exam
+Eyes: Vision grossly intact.
+Neck/Thyroid: Decreased Range of Motion (ROM) with rotation right and extension, positive Spurling's right, cervical tenderness.
+Back: lumbosacral tenderness, decreased ROM with flexion, straight leg raising test positive bilaterally.
+Neurological exam: alert and oriented, cognitive exam grossly normal, cooperative with exam, cranial nerves 2-12 grossly intact, motor strength normal upper extremities except 4/5 in RIGHT deltoids, deep tendon reflexes 2+ symmetrical, gait normal, negative Hoffman's, 4/5 strength RIGHT lower extremity in hamstrings and 3/5 in bilateral iliopsoas due to pain.
+Assessment:
+Lumbar radiculopathy
+Degenerative disc disease, lumbar
+Cervical radiculopathy
+Other spondylosis, cervical region
+Right shoulder pain, unspecified chronicity
+Recommendation/recommend/plan: Ordered a lumbar MRI to better evaluate for stenosis and nerve root impingement.  Will refer the patient for lumbar physical therapy. Advised the patient to proceed with his pain management appointment this week as scheduled for pain medication refills. He will follow up in 2 months to reassess his symptoms. Ordered a cervical MRI to better evaluate for stenosis and nerve root impingement. Will refer the patient for cervical physical therapy. Ordered right shoulder X-ray.
+Follow-up: 2 months
+Treatment: Referred to STAR Physical Therapy for cervical and lumbar physical therapy.
+Plan of care: Lumbar MRI, cervical MRI, right shoulder X-ray,  Referral to pain management, Referral to physical therapy.  2 month follow up. | MR - Nashville Neurosurgery Associates - Jenkins Charles.pdf | 17-21
+06/17/2024 | Sumner Medical Group
+
+Megan Mason, M.D. | Follow-up visit for hand weakness
+Reason or appointment: Lesion of ulnar nerve bilateral upper limbs
+Subjective: He is here for evaluation of hand weakness. began 8-12 months ago. awoke one morning with inability to extend fingers. grip is fine, but difficulty extending fingers. Sore in the wrist and around the shoulder. No weakness with wrist extension, elbow extension. Some tingling in posterior forearm, aching pain in posterior forearm. Has not spread to any new areas, just never resolved, no improvement, no dysphagia, head drop, ptosis, diplopia, no leg weakness. 1 month ago, was read ended by tractor trailer, has neck tightness. was evaluated at skyline. Reports mid T spine disc herniation. planning to get X-rays. following with neurosurgery Dr. James Barry.
+Physical examination:
+Sensory: Right upper extremity: Pinprick decrease posterior forearm
+Follow-up: 3 months. | MR - Sumner Medical Group & Express Care Gallatin - Jenkins Charles.pdf | 5-7
+06/26/2024 | Sumner Medical Group
+
+Megan Mason, M.D. | Follow-up visit for electromyogram bilateral upper extremity
+Reason for appointment: EMG bilateral upper extremity assessments
+Assessment:
+Cervical radiculopathy - began fall 2023 with pain in right shoulder, spread into arm then forearm, then developed weakness in right hand (finger extension>wrist extension) - no bulbar symptoms no combination UMN/LMN signs and symptoms, degenerative changes with chief complaint of stenosis mild 3/4, 5/6, 6/7,7/T1. NF stenosis mild B 2/3, severe B 3/4, severe R and moderate left 4/5, moderate-severe B 5/6, severe right and moderate L 6/7, moderate-severe B 77/T1. EMG/NCSBUE (6/2024): 1. Severe acute LEFT ulnar at elbow 2. Acute RIGHT C5 radical. Acute right radial neuropathy with acute denervation in extensor indicis, extensor carpi radialis longus, brachioradialis and chronic reinnervation in triceps. I cannot entirely exclude RIGHT C6/7 radical but this is less likely. Mild right cervicothoracic spine, severe LR ulnar at the elbow, mild L CTS, widespread acute denervation changes
+Ulnar neuropathy at elbow of left upper extremity, severe, worse versus 05/2015 -consider surgical options --following with Dr. Kerry neurosurgery
+Acute radial nerve palsy of right upper extremity, will image upper arm/shoulder - PT/OT.
+Assessment
+Cervical radiculopathy
+Right carpal tunnel syndrome
+Ulnar neuropathy at elbow of left upper extremity
+Acute radial nerve palsy of right upper extremity | MR - Sumner Medical Group & Express Care Gallatin - Jenkins Charles.pdf | 3-4
+06/26/2024 | Sumner Medical Group
+
+Megan Mason, M.D. | EMG/Nerve Conduction Study
+Clinical Indication/Clinical History/Indication/Reason/History/Test Ind/History of Present Illness
+Patient Complaints:see clinic notes.
+Patient History / Exam:see clinic notes
+NCV & EMG Findings
+Evaluation of the left ulnar motor nerve showed reduced amplitude (2.2 mM) and decreased conduction velocity(A Elbow-B Elbow, 40 m/s). The right median sensory nerve showed prolonged distal peak latency (3.7 ms).The left ulnar sensory and the right ulnar sensory nerves showed prolonged distal peak latency (L3.7. R3,4 ms)and reduced amplitude (13.4, R2.0 µV). All remaining nerves (as indicated in the following tables) were withinnormal limits.F Wave studies indicate that the left ulnar F wave has prolonged latency (37.33 ms). The right ulnar F wave hasprolonged latency (31.33 ms). All remaining F Wave latencies were within normal limits.Needle evaluation of the right biceps muscle showed moderately increased spontaneous activity, moderatelyincreased motor unit amplitude, slightly increased motor unit duration, and moderately increased polyphasicpotentials. The right triceps muscle showed moderately increased motor unit amplitude, moderately increasedmotor unit duration, and slightly increased polyphasic potentials. The right deltoid muscle showed moderatelyIncreased spontaneous activity, slightly increased motor unit amplitude, moderately increased motor unit:duration, slightly increased polyphasic potentials, and diminished recruitment. The left first dorsal interosseousmuscle showed moderately increased spontaneous activity, moderately increased motor unit amplitude,moderately increased motor unit duration, moderately increased polyphasic potentials, and diminishedrecruitment. The left triceps and the left flexor digitorum profundus muscles showed moderately increasedmotor unit amplitude, moderately increased motor unit duration, moderately increased polyphasic potentials,and diminished recruitment. The right extensor carpi radialis longus and the right brachioradialis musclesshowed moderately increased spontaneous activity, slightly increased motor unit amplitude, moderatelyincreased motor unit duration, and slightly increased polyphasic potentials. The right extensor indicis muscleshowed moderately increased spontaneous activity, moderately increased motor unit amplitude, slightlyincreased motor unit duration, moderately increased polyphasic potentials, and diminished recruitment. Allremaining muscles (as indicated in the following table) showed no evidence of electrical instability.
+Impression
+Nerve Conduction Studies.
+Comparison
+(No data found)
+Comments
+(No data found)
+Addendum
+(No data found)
+Plan
+(No data found)
+Recommendation
+(No data found)
+Treatment
+(No data found) | MR - Sumner Medical Group & Express Care Gallatin - Jenkins Charles.pdf | 8-13
+08/20/2024 | Premier Radiology Gallatin
+
+Gustav Blomquist, M.D. | X-ray of right shoulder
+History: Pain in right shoulder
+Comparison: None.
+Findings: Fractures and/or dislocations: None. Joint spaces: Mild acromioclavicular and glenohumeral joint osteoarthritis. Soft tissues: Normal. Bone mineralization: Normal. Foreign bodies: None. Intrathecal leads are present with tip at T7-8.
+Impression: No acute abnormality identified. Mild acromioclavicular and glenohumeral joint osteoarthritis. | MR - Premier Radiology - Jenkins Charles.pdf | 11
+08/21/2024 | Premier Radiology Gallatin
+
+Gustav Blomquist, M.D. | MRI of cervical spine without contrast
+History: Other spondylosis, cervical region. Other spondylosis, cervical region
+Comparison: MRI cervical spine dated 09/11/2023.
+Findings: Bones: Straightening of the normal cervical lordosis. No fracture, subluxation, or dislocation is seen. Mild-to-moderate bilateral facet arthropathy is present from C2 through T1. Mild congenital spinal canal narrowing is present. Soft tissues: No paraspinal soft tissue swelling. No lymphadenopathy or mass. Spinal cord: Normal. Skull base: Normal. Disc levels:C1-2: Moderate atlantodental joint degenerative changes.C2-3: Mild-to-moderate right-sided neuroforaminal narrowing.C3-4: Moderate spinal canal narrowing on the left greater than the right. Moderate left and moderate to severe right neuroforaminal narrowing.C4-5: Mild spinal canal narrowing, left greater than the right. Mild-to-moderate LEFT and at least moderate to severe right neuroforaminal narrowing.C5-6: Endplate edema is present. Mild to moderate spinal canal narrowing on the left greater than the right. Moderate to severe left greater than right neuroforaminal narrowing.C6-7: Mild spinal canal narrowing on the right greater than the left. Moderate to severe bilateral neuroforaminal narrowing due to facet arthropathy and uncovertebral hypertrophy.C7-T1: Mild to moderate spinal canal narrowing. Other: Mild degenerative changes of the thoracic spine without significant spinal canal or neuroforaminal narrowing.
+Impression: Mild congenital spinal canal narrowing with degenerative changes described above. No acute abnormality or change from the prior study identified. | MR - Premier Radiology - Jenkins Charles.pdf | 7-8
+08/21/2024 | Premier Radiology Gallatin
+
+Gustav Blomquist, M.D. | MRI of lumbar spine without contrast
+History:  Radiculopathy, lumbar region
+Comparison: Lumbar spine MRI dated 09/11/2023.
+Findings
+Bones: No fracture or dislocation is identified. Transitional lumbosacral vertebral body is present.  Soft tissues: Posteriorly there are surgical changes. No paraspinal soft tissue swelling. Spinal cord/cauda equina: The cord has normal signal. Intrathecal leads create artifact posteriorly. The conus is at L1. Disc levels: T11-L1: Small posterior disc bulges with minimal anterior spinal canal narrowing. L1-2: No significant abnormality. L2-3: Retrolisthesis of L2 on L3. Mild bilateral facet arthropathy with facet widening. Moderate to severe spinal canal narrowing due to the combination of disc disease and ligamentum flavum hypertrophy. Moderate to severe right greater than left neuroforaminal narrowing. Endplate edema is seen. Moderate to severe disc space narrowing. Left greater than right lateral recess narrowing. L3-4: Mature anterior fusion with intervertebral disc spacer. Minimal bilateral neuroforaminal narrowing. Mild bilateral facet arthropathy. L4-5: Mature anterior fusion with intervertebral disc spacer. Minimal bilateral neuroforaminal narrowing. Mild bilateral facet arthropathy. L5-S1: Moderate to severe bilateral facet arthropathy. Moderate RIGHT greater than left neuroforaminal narrowing.
+Impression: Degenerative changes of the spine at L2-3 above the fusion may be clinically significant and are slightly progressed compared to the prior study. | MR - Premier Radiology - Jenkins Charles.pdf | 9-10
+08/26/2024 | Nashville Neurosurgery Associates, Gallatin
+
+James Barry III, M.D., Erica Pennington, NP | Follow-up visit for neck and back pain
+Chief complaint: Neck and back pain
+HPI/history of present illness: Back pain: Mr. Jenkins presents for follow up to review his MRI results. As you recall, he has a previous history of lumbar fusion at L3-5, as well as, placement of a Medtronic SCS on 10/20/16, both by Dr. Schooley. He was transported by EMS to the Skyline ER on 4/26/24 after being involved in a multi-vehicle MVC. He reported that he was entering onto the interstate when he was suddenly rear-ended by a tractor trailer. He stated that he was restrained with a negative airbag deployment and a positive LOC. On exam, he had tenderness over C7 and his lumbar area without any focal neurological deficits. CT scans of the cervical and lumbar spine were negative for acute fractures or dislocation. Lumbar hardware and neurostimulator leads appeared intact. The lumbar CT scan also showed significantly increased degenerative changes at L2-3. The patient was discharged on 4/26/24 with prescriptions for Robaxin 750 mg and Lidocaine patches and advised to follow up with his PCP for further evaluation of his symptoms. He was referred to our office for evaluation of cervical radiculopathy by his PCP Kathryn Helson FNP. At his last visit on 6/3/24, he was referred for cervical and lumbar physical therapy and a new cervical and lumbar MRI and a right shoulder x-ray were ordered. Today, the patient reports neck pain that radiates into his bilateral arms to his hands (right>left) and lower back pain that radiates into his bilateral hips and groin. He states that he has numbness and tingling in his BL upper extremities and decreased fine motor coordination. He tells me that he has an intermittent burning sensation, as well as numbness, tingling and weakness in his left leg.  He tells me that his back pain is worse with bending and prolonged sitting, standing and walking; his neck pain is worse with moving his neck and raising his arm. He states that his bilateral legs will sometimes "lock up" with prolonged walking. His PCP has referred him to pain management. He reports that he is not using his SCS regularly. He is on an Aspirin 81 mg daily. The patient is now here for further evaluation and management.
+Interval history/subjective/subjective complaints: The patient reports neck pain that radiates into his bilateral arms to his hands (right>left) and lower back pain that radiates into his bilateral hips and groin. He states that he has numbness and tingling in his BL upper extremities and decreased fine motor coordination. He tells me that he has an intermittent burning sensation, as well as numbness, tingling and weakness in his left leg. He tells me that his back pain is worse with bending and prolonged sitting, standing and walking; his neck pain is worse with moving his neck and raising his arm. He states that his bilateral legs will sometimes "lock up" with prolonged walking. His PCP has referred him to pain management. He reports that he is not using his SCS regularly. He is on an Aspirin 81 mg daily.
+Review of system/ROS
+General/constitutional: Unable to sleep admits.
+Genitourinary: Frequent urination admits.
+Musculoskeletal: Low back pain admits., Neck pain admits, trouble walking admits., Joint swelling admits, numbness admits, joint pain admits.
+Neurologic: Weakness admits. Headache admits.
+Examination/objective findings/objective/physical exam/exam
+Back: Lumbosacral tenderness, decreased ROM with flexion, straight leg raising test positive bilaterally.
+Extremities: Unable to completely open right hand due to possible scar tissue on palm (patient reports history of deep laceration to the palm in the past.
+Neurological exam: Alert and oriented, cognitive exam grossly normal, cooperative with exam, cranial nerves 2-12 grossly intact, motor strength normal upper extremities except 4/5 with RIGHT grip, deep tendon reflexes 2+ symmetrical, gait normal, negative Hoffman's, 4/5 strength bilateral lower extremities in quadriceps/hamstrings and 3/5 in left dorsiflexors, diminished sensation LEFT lower extremity.
+Assessment:
+Lumbar stenosis with neurogenic claudication
+Spondylolisthesis, lumbar region
+Radiculopathy, lumbar region
+Other spondylosis, lumbosacral region
+Other spondylosis, cervicothoracic region
+Cervical pain
+Primary osteoarthritis, right shoulder
+Recommendation: Patient was seen today in clinic by Dr. Barry and myself. Reviewed lumbar MRI images and report, which show a solid L3-5 fusion with surgical hardware intact and the spinal cord and nerves well-decompressed at those levels. There is multilevel spondylosis with a retrolisthesis of L2 on L3 that in combination with bilateral facet arthropathy with facet widening, disc disease and ligamentum flavum hypertrophy results in moderate to severe central stenosis and moderate to severe bilateral foraminal stenosis at L2-3. Dr. Barry discussed the options for surgery and has recommended an L2-3 TLIF with possible SCS removal for the patient. General surgical risks including bleeding, infection, pain, failure to achieve goals of surgery (no guarantee of outcome), need for further surgery, anesthesia risks, medical complications (heart attack, stroke, blood clot, death, others) and damage to surrounding structures were discussed in detail. Risks particular to this surgery including seroma/hematoma, cerebrospinal fluid leak, blood vessel injury, nerve injury, spinal cord injury, weakness, paralysis, numbness, bowel/bladder dysfunction, hardware failure, failure to fuse, soft tissue injury, adjacent level disc disease, failure to alleviate symptoms, persistent or worsening pain and need for revision surgery were also discussed in exquisite detail. The patient has voiced understanding of these risks and benefits and has provided verbal consent to proceed with surgery. Dr. Barry discussed the increased risk for damage to the SCS due to the level of the patient's surgery at L2-3. The patient states that he is not using the SCS regularly and is agreeable to having it removed if needed during surgery. Will call the patient to schedule surgery. He will need to stop his Aspirin 5 days before and hold 5 days after surgery.  Reviewed cervical MRI images and report with Dr. Barry, which show multilevel spondylosis with moderate to severe bilateral neuroforaminal narrowing due to facet arthropathy and uncovertebral hypertrophy from C3-C7. There is mild to moderate spinal stenosis at C3-4 and C5-6 with no evidence of spinal cord signal abnormality. Dr. Barry recommends continued conservative management of the patient's cervical stenosis. Will resend his referral to PT as he states he did not receive a call from the facility to schedule an appointment. Reviewed right shoulder x-ray images and report, which show mild acromioclavicular and glenohumeral joint osteoarthritis.
+Follow-up: Will call to schedule surgery
+Treatment: L2-3 TLIF with possible SCS removal
+Return to work status: Not specified in the provided text.
+Plan of care: L2-3 TLIF with possible SCS removal; continued conservative management of cervical stenosis; cervical physical therapy with traction;  patient needs to hold Aspirin 5 days prior and 5 days after surgery. | MR - Nashville Neurosurgery Associates - Jenkins Charles.pdf | 11-16
+09/16/2024 | Nashville Neurosurgery Associates, Gallatin
+
+James Barry III, M.D. | Follow-up visit for review MRI result
+Reason for Appointment: Patient** unhappy that his insurance will not approve surgery without PT or injections -wants to discuss
+History of Present Illness
+Back pain: Mr. Jenkins presents for follow up to review his MRI results. As you recall, he has a previous history of lumbarfusion at L3-5, as well as, placement of a Medtronic SCS on 10/20/16, both by Dr. Schooley. He was transported by EMS to the Skyline ER on 4/26/24 after being involved in a multi-vehicle MVC. He reported that he was entering onto the interstate when he was suddenly rear-ended by a tractor trailer. He stated that he was restrained with a negative airbag deployment and a positive LOC. On exam, he had tenderness over C7 and his lumbar area without any focal neurological deficits. CT scans of the cervical and lumbar spine were negative for acute fractures or dislocation. Lumbar hardware and neurostimulator leads appeared intact. The lumbar CT scan also showed significantly increased degenerative changes at L2-3. The patient was discharged on 4/26/24 with prescriptions for Robaxin 750 mg and Lidocaine patches and advised to follow up with his PCP for further evaluation of his symptoms. He was referred to our office for evaluation of cervical radiculopathy by his PCP Kathryn Helson FNP. At his last visit on 6/3/24, he was referred for cervical and lumbar physical therapy and a new cervical and lumbar MRI and a right shoulder x-ray were ordered. Today, the patient reports neck pain that radiates into his bilateral arms to his hands (right>left) and lower back pain that radiates into his bilateral hips and groin. He states that he has numbness and tingling in his BL upper extremities and decreased fine motor coordination. He tells me that he has an intermittent burning sensation, as well as numbness, tingling and weakness in his left leg. He denies any bowel /bladder dysfunction. The patient tells me that his back pain is worse with bending and prolonged sitting, standing and walking; his neck pain is worse with moving his neck and raising his arm. He states that his bilateral legs will sometimes "lock up" with prolonged walking. His PCP has referred him to pain management. He reports that he is not using his SCS regularly. He is on an Aspirin 81 mg daily. He returns today for follow up. He states that his symptoms are the same as previous. He feels barely able to do his ADLs. He states he tried PT and ESIS in the past and they did not help so he does not want to do that again. He feels debilitated and would like to proceed with surgery if possible.
+Interval history: He returns today for follow up. He states that his symptoms are the same as previous. He feels barely able to do his ADLs. He states he tried PT and ESIS in the past and they did not help so he does not want to do that again. He feels debilitated and would like to proceed with surgery if possible.
+Review of system:
+BACK: Lumbosacral tenderness, decreased ROM with flexion, straight leg raising test positive bilaterally. Extremities: Unable to completely open right hand due to possible scar tissue on palm (patient reports history of deep laceration to the palm in the past), motor strength normal upper extremities except 4/5 with right grip, deep tendon reflexes 2+ symmetrical, gait normal, negative Hoffman's, 4/5 strength bilateral lower extremities in quadriceps/hamstrings and 3/5 in LEFT dorsiflexors, diminished sensation LEFT lower extremity.
+Recommendation: We discussed again his imaging findings of severe adjacent segment disease at L2-3 with associated stenosis; this is likely a large component of his back pain and radicular leg symptoms. Discussed the surgical plan of L2-3 TLIF in detail using a 3d model; we discussed the benefits and risks including pain, bleeding, infection, scar, nerve damage, cerebrospinal fluid leak, hardware failure and death: he would like to proceed. Will resubmit to insurance operative plan, patient has tried and failed extensive conservative measures.
+Follow-up: Surgery scheduled for 09/23/2024
+Treatment: Return to Work Status | MR - Nashville Neurosurgery Associates - Jenkins Charles.pdf | 7-10
+09/20/2024 | Highpoint Health - Sumner
+
+William Reed, M.D. | X-ray of chest
+Indications: Preoperative.
+Comparison: None.
+Findings: Lungs: No confluent airspace opacity, pleural effusion, or pneumothorax. Discoid atelectasis versus linear scarring along the left fissure. Cardiac: Markedly enlarged cardiac silhouette. Mediastinum: No acute findings. Musculoskeletal: No acute osseous finding. Thoracic spinal nerve stimulator.
+Conclusion Markedly enlarged cardiac silhouette. | MR - Nashville Neurosurgery Associates 09-16-24 - 12-02-24.pdf | 22
+09/23/2024 | Highpoint Health - Sumner
+
+Peyton Pinkard, M.D. | CT of lumbar spine
+Indications: Back pain.
+Comparison: None.
+Findings: Multiple intraoperative fluoroscopic images of the lumbar spine demonstrate ongoing surgical procedure performed by Dr. Barry. Total fluoroscopy time for this procedure was 21.6 seconds. Total fluoroscopy time was 17.89 mGy. | MR - Nashville Neurosurgery Associates 09-16-24 - 12-02-24.pdf | 21
+09/23/2024 | Highpoint Health - Summer with Ascension Saint Thomas
+
+James Barry III, M.D., Megan Nelson, PA-C | Operative Report for L2-L3 posterior lateral fusion. L2-L3 transforaminal interbody fusion. L2-L3 laminectomy with fascitectomy and foraminotomy. Use of intraoperative neuromonitoring. Use of allograft and autograft for fusion purposes. Removal of spinal cord stimulator.
+Indications for procedure: Patient with a prior history of L3-L5 fusion. He had done well for a long period of time after that. Unfortunately developed worsening symptoms and ultimately got spinal cord stimulator which did not help much. He presented to me for a second opinion. Imaging showed significant progression of the degradation of the disk space at L2-L3 with retrolisthesis of the L2 on L3 and signs of instability in the joint. The patient had lots of axial and radicular pain. He had tried multiple things previously including physical therapy and prior ESI’s without improvement. He insisted that he did not want to try these things again. We discussed his imaging findings, what could possibly be done. My recommendation was for L2-L3 transforaminal interbody fusion. We discussed risks in detail including pain, bleeding, infection, scar, nerve damage, CSF leak, hardware failure, and death, and he agreed to proceed.
+Preoperative and postoperative diagnosis/preop diagnosis/preoperative dx: L2-L3 spondylolisthesis.
+Procedure performed: L2-L3 posterior lateral fusion. L2-L3 transforaminal interbody fusion. L2-L3 laminectomy with fascitectomy and foraminotomy. Use of intraoperative neuromonitoring. Use of allograft and autograft for fusion purposes. Removal of spinal cord stimulator.
+Operative findings: Instability of the L2-L3 joint with widen facet capsules and significantly degraded L2-L3 disk.
+Findings Instability of the L2-L3 joint with widen facet capsules and significantly degraded L2-L3 disk.
+Implant: 7.5x45mm screws (bilaterally at L2 and L3), 7 to 12x22 expanding 8-degree lordotic cage, 5.5x40mm lordotic rods.  2cc of OsteoAmp, 5cc of OsteoAmp and 15cc of cancellous chips.
+Outcome of procedure: There had been no apparent complications. There were no changes in morning throughout the case. The patient was flipped supine, extubated and sent to PACU in good condition.
+Transferred to: PACU | MR - Nashville Neurosurgery Associates 09-16-24 - 12-02-24.pdf | 23-25
+10/21/2024 | Nashville Neurosurgery Associates, Gallatin
+
+James Barry III, M.D. | Follow-up Visit status post surgery
+Chief complaint: 4 week postoperative surgery
+History of present illness Back pain: Patient presents today for wound check. He is s/p L2-L3 TLIF with SCS removal on 9/23/2024. As you recall, he has a previous history of lumbar fusion at L3-5, as well as, placement of a Medtronic SCS on10/20/16, both by Dr. Schooley. Prior to surgery he was experiencing lower back pain that radiated into his bilateral hips and groin. He reported an intermittent burning sensation, as well as numbness, tingling and weakness in his left leg. Today he reports doing well after surgery. He did have to return to the hospital due to inability to urinate or have a bowel movement. He also started to vomit. He was found to have a partial small bowel obstruction which was resolved. Leg pain is much better after surgery. He is wearing LSO and following restrictions.
+Interval history: He denies any concerns with the incision site.
+Physical examination:
+Wound healing well. No erythema or sign of infection. No significant swelling noted
+Assessment:
+Lumbar stenosis with neurogenic claudication
+Spondylolisthesis, lumbar region
+Radiculopathy, lumbar region
+Other spondylosis, lumbosacral region
+Recommendation:
+Lumbar stenosis with neurogenic claudication - Notes: Patient is overall doing very well after surgery. He is wearing brace and following restrictions. Incision is healing well without concerns. Will send him for X-rays today. He is following with pain management. Follow up in 6 weeks. He will call sooner with any questions or concerns.
+Spondylolisthesis, lumbar region - X-ray of lumbar spine
+Follow-up: Follow-up scheduled for 12/02/2024
+Treatment: Will send him for X-rays today.
+Return to work status: Disabled: admits. | MR - Nashville Neurosurgery Associates 09-16-24 - 12-02-24.pdf | 12-14
+10/21/2024 | Highpoint Health - Sumner
+
+Ryan Glidewell, M.D. | CT of lumbar spine
+Indications: Spondylolisthesis, lumbar region
+Comparison: CT of abdomen and pelvis 10/05/2024
+Findings: Five lumbar type vertebral bodies. Maintained alignment. Postoperative changes of posterior and interbody fusion at L2-L3 with laminectomy. Additional interbody fusion changes spanning L3 through L5.Right L3-L4 and bilateral L4-L5 facet joint arthrodesis screws. No acute hardware complication identified. Mild degenerative disc disease, greatest at T12-L1. Moderate multilevel facet joint osteoarthritis.
+Impression: Postoperative lumbar spine with multilevel spondylosis, as above. | MR - Nashville Neurosurgery Associates 09-16-24 - 12-02-24.pdf | 20
+12/02/2024 | Nashville Neurosurgery Associates, Gallatin
+
+James Barry III, M.D. | Follow-up visit for status post surgery
+Chief complaint: 10 week follow-up status post surgery
+History of present illness: Back pain: Mr. Jenkins presents today for wound check. He is s/p L2-L3 TLIF with SCS removal on 9/23/24. As you recall, he has a previous history of lumbar fusion at L3-5, as well as, placement of a Medtronic SCS on 10/20/16, both by Dr. Schooley. Prior to surgery he was experiencing lower back pain that radiated into his bilateral hips and groin. He reported an intermittent burning sensation, as well as numbness, tingling and weakness in his left leg. Today he reports doing well after surgery. He did have to return to the hospital due to inability to urinate or have a bowel movement. He also started to vomit. He was found to have a partial small bowel obstruction which was resolved. Leg pain is much better after surgery. He is wearing LSO and following restrictions. He returns today for follow up. He states that he is doing very well. His leg symptoms are pretty much resolved. He still has some back tightness he notices with longer walkers or working out. He continues to wear the LSO brace intermittently for comfort.
+Interval history: He did have to return to the hospital due to inability to urinate or have a bowel movement. He also started to vomit. He was found to have a partial small bowel obstruction which was resolved. Leg pain is much better after surgery. He is wearing LSO and following restrictions. He returns today for follow up. He states that he is doing very well. His leg symptoms are pretty much resolved. He still has some back tightness he notices with longer walkers or working out. He continues to wear the LSO brace intermittently for comfort.
+General/Constitutional: Unable to sleep admits. Genitourinary: Frequent urination admits. Musculoskeletal: Low back pain admits. Neck pain admits. Trouble walking admits. Joint swelling admits. Numbness admits. Joint pain admits. Neurologic: Weakness admits. Headache admits.
+Physical examination: Wound healing well. No erythema or sign of infection. No significant swelling noted.
+Assessment/diagnoses:
+Lumbar stenosis with neurogenic claudication
+Spondylolisthesis, lumbar region
+Radiculopathy, lumbar region
+Other spondylosis, lumbosacral region
+Recommendation: Patient is overall doing very well after surgery. He is wearing brace and following restrictions. Incision is healing well without concerns. Will send him for x-rays today. He is following with pain management. Follow up as per needed basis
+Follow-up: As per needed basis.
+Treatment: Lumbar stenosis with neurogenic claudication
+Work status: Disabled: Admits. | MR - Nashville Neurosurgery Associates 09-16-24 - 12-02-24.pdf | 9-11
+12/02/2024 | Highpoint Health - Sumner
+
+William Reed, M.D. | X-ray of lumbar spine
+Indications:  Spondylolisthesis lumbar region.
+Comparison: 10/21/2024.
+Findings: Prominent postsurgical changes of the lumbar spine with posterior fusion L2-L3.Intervertebral body spacers at L2-L3, L3-L4, and L4-L5. Transpedicular screws at L5 and left unilateral transpedicular screw at L4. Hardware appears intact and in stable position. Lumbar vertebral body heights are maintained. Stable alignment. Prominent degenerative disc disease at T12-L1 and L5-S1.
+Impression: Postsurgical changes of the lumbar spine as detailed above. Prominent multilevel degenerative disc disease as above. | MR - Nashville Neurosurgery Associates 09-16-24 - 12-02-24.pdf | 19
