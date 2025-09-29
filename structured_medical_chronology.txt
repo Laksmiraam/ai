@@ -1,0 +1,557 @@
+MEDICAL CHRONOLOGY - STRUCTURED REPORT
+==========================================
+
+CASE INFORMATION
+----------------
+Patient: Kevin Marcum
+Date of Loss: 11/23/2023 (Motor Vehicle Collision)
+Focus: Neck and back injuries resulting from rear-end collision
+
+ACCIDENT REPORT
+===============
+Date and Time: 11/23/2023, approximately 18:30
+Location: Not specified in available records
+Incident Type: Motor Vehicle Collision - Rear-end collision
+Vehicle Details:
+- Patient was restrained driver of SUV
+- Struck by sedan from behind
+- Airbag deployment: No
+- Seatbelt: Yes, appropriately restrained
+- Patient was slowing down due to traffic ahead
+
+EMS REPORT
+==========
+Status: No EMS transport documented
+Patient self-transported to emergency room
+
+INJURY REPORT
+=============
+Date of Injury: 11/23/2023
+Causation Statement: 
+- Dr. Manuel Ramirez, MD (02/22/2024): "Based on patient's history, mechanism of injury, physical exam findings, and available imaging, it is within a reasonable degree of certainty that his pain complaints and injuries were directly caused by the motor vehicle collision"
+
+Injuries Sustained:
+- Cervicalgia
+- Pain in thoracic spine
+- Spinal instabilities, lumbosacral region
+- Pain in right knee
+- Pain in right hip
+- Sprain of ligaments of cervical spine
+- Sprain of ligaments of lumbar spine
+- Other low back pain
+- Strain of muscle, fascia and tendon of lower back
+- Sacrococcygeal disorders
+- Other spondylosis, lumbosacral region
+- Intervertebral disc disorders with radiculopathy, lumbosacral region
+- Other intervertebral disc displacement, lumbosacral region
+- Radiculopathy, lumbosacral region
+
+Procedures Performed:
+- 07/02/2024: L4-5 interlaminar epidural steroid injection with fluoroscopic needle guidance
+
+Return to Work Status: Unavailable
+Disability Status: Unavailable
+Aggravation of Pre-existing Conditions: Unavailable
+Post-surgical Complications: None
+
+MISSING RECORDS
+===============
+Hospital/Medical Provider | Date/Time Period | Missing Status | Reference
+-------------------------|------------------|----------------|----------
+No specific missing records identified in available documentation
+
+PATIENT HISTORY
+===============
+Drug Allergy: Unavailable
+Other Allergy: Unavailable
+Family History: Unavailable
+Social History: Unavailable
+Past Medical History: Unavailable
+Past Surgical History: Unavailable
+Prior Occupational History: Unavailable
+Current Occupational Status: Unavailable
+
+DETAILED MEDICAL CHRONOLOGY
+===========================
+
+11/25/2023 - Baylor Scott & White - Aubrey
+Provider: Jonathan Delaughter, DO
+Visit Type: Emergency Room
+Chief Complaint: Motor vehicle accident with neck and back pain
+
+History of Present Illness:
+- Patient presents 2 days post-MVA (11/23/2023)
+- Was restrained driver when rear-ended
+- Denies airbag deployment, hematuria, fever, chills, SOB, abdominal pain
+- Symptoms: Generalized neck and back pain, dull/aching quality, mild severity
+- Sudden onset 11/23/2023 at 18:30
+
+Physical Examination:
+- Neck: Normal ROM, trachea midline, paravertebral muscle spasms bilateral cervical into trapezius
+- Back: Normal inspection, normal ROM, paravertebral muscle spasms bilateral lumbar spine
+
+Imaging:
+- Cervical spine X-ray: Negative for acute fracture, mild degenerative changes C5-C6
+- Lumbar spine X-ray: Negative for acute fracture, mild degenerative changes lower lumbar spine
+
+Diagnosis:
+- Motor vehicle crash
+- Sprain of ligaments of cervical spine, initial encounter
+- Sprain of ligaments of lumbar spine, initial encounter
+
+Treatment:
+- Cyclobenzaprine 10mg
+- Indomethacin oral 25mg
+- Discharge home with NSAIDs, muscle relaxers, RICE protocol
+
+12/26/2023 - ATI Physical Therapy
+Provider: Need Manual Verification
+Visit Type: Medical History Intake
+- Injury related to car accident
+- Has primary care physician
+- Race/Ethnicity: Asian
+- Smoking: Yes, over a year
+
+01/02/2024 - ATI Physical Therapy
+Provider: Stephen Holland, Self MD
+Visit Type: Physical Therapy Initial Evaluation
+
+Chief Complaint: Lower back pain; poor tolerance to prolonged sitting
+
+Current Functional Limitations:
+- Bending: Emptying dishwasher, making bed
+- Cleaning: Vacuuming, sweeping
+- Dressing: Donning/doffing shoes/socks
+- Overhead tasks
+- Pulling/pushing tasks
+- Sitting > 30 minutes
+
+Pain Assessment:
+- Nature: Rear-ended on Thanksgiving, initially okay but developed lower back pain
+- Radiation: Upper back, no radicular symptoms
+- Aggravating factors: Prolonged sitting
+- Relieving factors: Standing and walking
+- Current medication: None
+
+Physical Examination:
+- Lumbar Flexion: Minimum loss
+- Lumbar Extension: Moderate loss
+- Lumbar Side Bending (R): Minimum loss
+- Lumbar Side Bending (L): Minimum loss
+
+Outcome Assessments:
+- Modified Oswestry: 28%
+- VR-12 Mental Component Summary: 38 points
+- VR-12 Physical Component Summary: 50 points
+
+Treatment Plan:
+- 2x per week for 6 weeks
+- Therapeutic exercises, manual therapy, neuromuscular re-education
+- Therapeutic activities, cold/hot packs, electrical stimulation, dry needling
+
+01/08/2024 - ATI Physical Therapy
+Provider: Need Manual Verification
+Visit Type: Therapy Session
+- Patient tolerated session well without adverse effects
+- Continue skilled PT to increase mobility and strength
+
+01/15/2024 - ATI Physical Therapy
+Provider: Stephen Holland
+Visit Type: Therapy Session
+- Patient tolerated exercises well
+- Continue core stabilization to reduce stress on lumbar spine
+
+01/17/2024 - ATI Physical Therapy
+Provider: Need Manual Verification
+Visit Type: Therapy Session
+- Patient tolerated treatment well with verbal cues needed for correct exercise form
+- Continue focus on lumbar stabilization to reduce pain
+
+02/05/2024 - Direct Orthopedic Care
+Provider: Dana Tolleson, PA-C
+Visit Type: Office/Follow-up
+
+Chief Complaint: Lower back pain
+
+History:
+- 3 months post-MVA
+- Was rear-ended, airbags did not deploy
+- Hit head but no loss of consciousness
+- No EMS transport
+- 2 days post-accident developed low back pain
+- Went to ER, X-rays normal, prescribed pain meds (not picked up)
+- PT at ATI Prosper twice weekly for 1 month with minimal improvement
+- Right-sided lower back pain aggravated by sitting 3-4 hours
+- Desk job
+
+Physical Examination:
+- TTP right lumbar paraspinal muscles and right SI joint
+- ROM intact: Flexion, extension, rotation, lateral bending
+- Strength 5/5 bilaterally
+
+Imaging:
+- Thoracic/Lumbar X-rays: Normal findings, no fracture, disc space narrowing at L5-S1
+- Pelvis X-ray: Normal findings, no fracture or dislocation
+- MRI of lumbar spine reviewed
+
+Assessment:
+- Other low back pain
+- Strain of muscle, fascia and tendon of lower back, initial encounter
+- Sacrococcygeal disorders, not elsewhere classified
+
+Plan:
+- Rest, activity modification
+- Continue formal PT
+- Start oral meloxicam
+- Consider standing desk and ergonomic chair
+- Pain management consultation
+- MRI of lumbar spine without contrast
+- Follow-up in 2-3 weeks
+
+02/06/2024 - ATI Physical Therapy
+Provider: Self MD
+Visit Type: PT Discharge Summary
+
+Primary Complaint: Lower back pain; poor tolerance to prolonged sitting
+Functional Status: Patient notes performing at prior level of function
+
+Physical Examination:
+- Lumbar Flexion: Minimum loss
+- Lumbar Extension: Moderate loss
+- Lumbar Side Bending (R): Minimum loss
+- Lumbar Side Bending (L): Minimum loss
+
+Discharge Diagnosis: Lumbar pain
+Total Sessions: 4 PT sessions
+
+02/22/2024 - Direct Orthopedic Care
+Provider: Manuel Ramirez, MD
+Visit Type: Office Visit
+
+Chief Complaint: Lower back pain
+
+Pain Assessment:
+- Worst pain (30 days): 4/10
+- Lowest pain (30 days): 1/10
+- Average pain (30 days): 2/10
+- Location: Bilateral low back (right > left)
+- Radiation: None
+- ADL Affected: Employment
+- Activity Limited: Using computer
+
+Treatment History:
+- Physical therapy: Helpful
+- Failed conservative treatments: Anti-inflammatories (NSAIDs/oral steroids)
+- No previous interventional procedures
+
+Physical Examination:
+- Facet Joints: (+) Bilateral L3-S1
+- SI Joint: (-) Bilateral
+- Lumbar Pain: (-) Flexion, (-) Extension
+- Lumbar Lateral Flexion Pain: (-) Bilateral
+- Straight Leg Raise: (-) Bilateral
+- Strength: 5/5 bilateral lower extremities
+- Sensation: Normal bilateral lower extremities
+- Gait: Normal
+
+Assessment:
+- Other low back pain
+- Other spondylosis, lumbosacral region
+
+Plan:
+- Continue PT
+- Take meloxicam daily for at least one week
+- Complete MRI
+- Follow-up in 1 month to review MRI results
+- Consider interventional procedures if warranted
+
+Causation Statement:
+"Based on Kevin's history, the mechanism of injury, physical exam findings, and available imaging, it is within a reasonable degree of certainty that his pain complaints and injuries were directly caused by the motor vehicle collision described above."
+
+02/28/2024 - DFW MRI
+Provider: Kevin Marcum, MD
+Visit Type: MRI of Lumbar Spine
+
+Clinical Indication: Low back pain
+
+Findings:
+1. L4-L5 left foraminal disc protrusion impinging the exiting left L4 nerve root
+2. L5-S1 central disc herniation with annular fissure deforming the ventral thecal sac with mild bilateral foraminal stenosis
+
+05/02/2024 - Direct Orthopedic Care
+Provider: Manuel Ramirez, MD
+Visit Type: Office Visit
+
+Chief Complaint: Lower back pain
+
+Pain Assessment:
+- Worst pain (30 days): 4/10
+- Lowest pain (30 days): 1/10
+- Average pain (30 days): 2/10
+- Location: Bilateral low back (right > left)
+- Radiation: None
+- ADL Affected: Employment
+- Activity Limited: Using computer
+
+Additional History:
+- Pain occasionally goes to right thigh
+- PT helpful, pain down to 4/10
+- Worse with prolonged sitting
+- Taking meloxicam PRN, OTC patches helpful
+
+Physical Examination:
+- MRI of lumbar spine (02/28/2024) reviewed
+
+Assessment:
+- Other spondylosis, lumbosacral region
+- Intervertebral disc disorders with radiculopathy, lumbosacral region
+- Other intervertebral disc displacement, lumbosacral region
+
+Plan:
+- MRI shows bulging discs at L4-5, L5-S1
+- Recommend LESI to L4-5
+- Follow-up 2 weeks to 1 month after procedure
+- Continue PT
+
+Causation Statement:
+"Based on Kevin's history, mechanism of injury, physical exam findings, and available imaging, it is within a reasonable degree of certainty that his pain complaints and injuries were directly caused by the motor vehicle collision described above."
+
+07/02/2024 - Texas Surgical Hospital
+Provider: Manuel Ramirez, MD
+Visit Type: L4-5 Interlaminar Epidural Steroid Injection
+
+Preoperative Diagnosis: Lumbar radiculopathy
+Postoperative Diagnosis: Lumbar radiculopathy
+
+Procedure Details:
+- Lumbar epidural steroid injection with C-arm fluoroscopic guidance
+- Myelogram without dural puncture
+- Spinal injection with local anesthetic
+- Anesthesia: IV general anesthesia
+
+Procedure Description:
+- Patient placed prone on X-ray table
+- Lower back prepped with antiseptic solution
+- L4-5 chosen as injection site under fluoroscopic guidance
+- 25-gauge needle for lidocaine infiltration
+- 20-gauge Tuohy needle for epidural space approximation
+- Contrast material injected to confirm needle location
+- 10 mL of 0.125% bupivacaine with 80 mg Depo-Medrol injected
+- No complications
+
+Condition: Patient tolerated procedure well, no complications
+Transport: Recovery room
+
+07/10/2024 - Direct Orthopedic Care
+Provider: Lyndsay Garza, PA-C
+Visit Type: Follow-up Visit
+
+Chief Complaint: L4-5 ILESI post-op
+
+History:
+- Following up on left spine pain
+- Had ILESI performed on L4-5
+- Increased pain on right side
+- Prior pain level 3-4, now 5-6
+- Sitting >2 hours aggravates back pain
+- No warmth around injection site
+- Denies radiating pain, distal numbness/tingling, saddle anesthesia, loss of bowel/bladder control
+
+Physical Examination:
+- TTP over right paraspinous musculature
+- Limited flexion in lumbar spine
+
+Assessment:
+- Other spondylosis with radiculopathy, lumbosacral region
+- Intervertebral disc disorders with radiculopathy, lumbosacral region
+- Radiculopathy, lumbosacral region
+
+Plan:
+- Injection did not help
+- No signs of infection
+- Follow-up with pain management specialist Dr. Hsiao
+- Return to clinic in 2 weeks
+
+08/07/2024 - Direct Orthopedic Care
+Provider: Chris Hsiao, MD
+Visit Type: Follow-up Visit
+
+Chief Complaint: Low back pain
+
+History:
+- L4-L5 ILESI on 07/02/24 with no relief
+- Lawyers mentioned chiropractor
+- Dr. Ramirez discussed rhizotomy if procedure didn't work
+- Pain and symptoms unchanged
+- Not taking medication
+
+Pain Assessment:
+- Worst pain (30 days): 5/10
+- Lowest pain (30 days): 1/10
+- Average pain (30 days): 2/10
+- Location: Bilateral low back (right > left)
+- Radiation: Right thigh
+- ADL Affected: Employment
+- Activity Limited: Using computer
+
+Treatment History:
+- Physical therapy: Helpful
+- Failed conservative treatments: Anti-inflammatories
+- No previous interventional procedures
+- Home exercise program: Currently performing
+
+Physical Examination:
+- Facet Joints: (+) Bilateral L3-S1
+- SI Joint: (-) Bilateral
+- Lumbar Pain: (-) Flexion, (-) Extension
+- Lumbar Lateral Flexion Pain: (-) Bilateral
+- Straight Leg Raise: (-) Bilateral
+
+Assessment:
+- Other spondylosis with radiculopathy, lumbosacral region
+- Intervertebral disc disorders with radiculopathy, lumbosacral region
+- Radiculopathy, lumbosacral region
+
+Plan:
+- 31-year-old male with right-sided low back pain post-MVC
+- Underwent lumbar ESI at L4/5 without relief
+- Pain is axial, likely facetogenic
+- Discussed trial of diagnostic right lumbar MBNB
+- Patient wishes to proceed
+- Resume PT and try chiropractic treatments
+- MRI images reviewed with patient
+
+Causation Statement:
+"Based on Kevin's history, mechanism of injury, physical exam findings, and available imaging, it is within a reasonable degree of certainty that his pain complaints and injuries were directly caused by the motor vehicle collision described above."
+
+Future Care Considerations:
+- Lumbar MBNB RFA if pain responsive to diagnostic MBNB
+- Continue PT
+- Return to clinic: 2 weeks after procedure
+
+08/15/2024 - Restoration Chiropractic
+Provider: Dr. Jake Schumann
+Visit Type: Initial Chiropractic Evaluation
+
+Subjective Complaints:
+- C1: Pain, discomfort, loss of ROM in occipital region
+- C2: Pain, discomfort, loss of ROM in C2 region
+- C3, C4: Pain, discomfort, loss of ROM in cervical region
+- T2, T3, T4: Pain, discomfort, loss of ROM in thoracic region
+
+Objective Findings:
+Cervical:
+- Asymmetry: Postural deficit in occipital/cervical and C2 regions
+- ROM: Traumatic subluxation and loss of segmental ROM at C1, C2, C3, C4 levels
+- Tissue: Bilateral spasm in occipital/cervical and C2 para-spinal musculature
+- Global ROM: Loss of cervical active ROM
+
+Thoracic:
+- Asymmetry: Postural deficit in thoracic region
+- ROM: Traumatic subluxation and loss of segmental ROM at T2, T3, T4 levels
+- Tissue: Bilateral spasm in thoracic para-spinal musculature
+- Global ROM: Loss of thoracic active ROM
+
+Diagnosis:
+- Cervicalgia
+- Pain in thoracic spine
+- Spinal instabilities, lumbosacral region
+- Pain in right knee
+- Pain in right hip
+
+Assessment: Partial recovery expected due to current deterioration of health and condition. Case may extend longer than usual due to slower recovery period to reach MMI.
+
+Treatment Rendered:
+- Chiropractic manual manipulation
+- Extremity adjustment
+
+Plan: 3 times per week for 4 weeks
+
+08/19/2024 to 10/02/2024 - Restoration Chiropractic
+Provider: Various (Jake Schumann, Robert Pompella, Daniel Noble)
+Visit Type: Multiple Chiropractic Sessions (16 visits)
+
+Summary of Progress:
+- 08/19/2024: 0% improvement in function and condition
+- 08/21/2024: 10% improvement in function
+- 08/22/2024: 0% improvement in condition
+- 08/26/2024: 10% improvement in function
+- 08/28/2024: 0% improvement in function
+- 08/29/2024: 10% improvement in function and condition
+- 09/03/2024: 10% improvement in function and condition
+- 09/04/2024: 0% improvement in function and condition
+- 09/05/2024: 10% improvement in function and condition
+- 09/10/2024: 20% improvement in function and condition
+- 09/18/2024: 20% improvement in function and condition
+- 09/19/2024: 20% improvement in function and condition
+- 09/23/2024: 30% improvement in function and condition
+- 09/26/2024: 30% improvement in function, 40% improvement in condition
+- 09/30/2024: 40% improvement in function, 50% improvement in condition
+- 10/02/2024: 40% improvement in function and condition
+
+10/07/2024 - Restoration Chiropractic
+Provider: Robert Pompella, DC
+Visit Type: Chiropractic Re-evaluation
+
+Subjective:
+- 50% improvement in function and condition since last visit
+
+Objective:
+- Improved cervical, thoracic, and lumbar ROM compared to last visit
+- Decreased number of palpated muscle spasms
+- Improved posture
+- Decreased pain upon palpation: Left hip, right hip
+- Asymmetry: Postural deficit in thoracic region
+- Tissue: Bilateral spasm in thoracic para-spinal musculature
+
+Assessment: Partial recovery expected due to current deterioration of health and condition. Case may extend longer than usual due to slower recovery period to reach MMI.
+
+Plan: Continue chiropractic treatment
+
+10/09/2024 to 11/06/2024 - Restoration Chiropractic
+Provider: Various (Jake Schumann, Robert Pompella, Daniel Noble)
+Visit Type: Multiple Chiropractic Sessions (8 visits)
+
+Summary of Progress:
+- 10/09/2024: 60% improvement in function and condition
+- 10/10/2024: 60% improvement in function and condition
+- 10/23/2024: 60% improvement in function and condition
+- 10/24/2024: 50% improvement in function, 60% improvement in condition
+- 10/30/2024: 60% improvement in function
+- 10/31/2024: 10% improvement in function and condition
+- 11/04/2024: 80% improvement in function and condition
+- 11/06/2024: 80% improvement in function and condition
+
+11/07/2024 - Restoration Chiropractic
+Provider: Robert Pompella
+Visit Type: Final Chiropractic Visit
+
+Subjective:
+- 90% improvement in function and condition since last visit
+
+Objective:
+- Decreased painful cervical, thoracic, and lumbar ROM compared to last visit
+- Decreased muscle spasm
+- Increased ROM: Right hip, right knee
+
+Assessment: Patient tolerated and responded to treatment well
+
+Plan: Adjusted segments: C4, T3, right hip, right sacro-iliac, L5
+
+REVIEWER'S COMMENTS
+===================
+* Multiple chiropractic visits have been combined and summarized briefly with significant events.
+* Chiropractic discharge summary is unavailable for review, therefore the last available visit has been captured as final visit.
+
+SUMMARY
+=======
+This medical chronology documents the treatment course for Kevin Marcum following a motor vehicle collision on 11/23/2023. The patient sustained neck and back injuries in a rear-end collision and underwent comprehensive treatment including emergency care, physical therapy, orthopedic evaluation, pain management procedures, and chiropractic care. The treatment spanned approximately 11 months with documented improvement in symptoms and function, particularly with chiropractic care showing progressive improvement from 0% to 90% over the course of treatment.
+
+Key findings include:
+- Confirmed causation by treating physicians
+- Multiple imaging studies showing disc pathology
+- Failed epidural steroid injection
+- Successful chiropractic treatment with significant functional improvement
+- Ongoing pain management considerations
+
+The case demonstrates a typical post-MVA treatment progression with multiple modalities attempted and varying degrees of success across different treatment approaches.
